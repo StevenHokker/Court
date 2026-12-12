@@ -1,0 +1,15 @@
+{
+  "judge":     { "name": "Судья",      "color": "#3b3b4f", "dir": "assets/characters/judge/" },
+  "lawyer":    { "name": "Защита",     "color": "#2b5fa8", "dir": "assets/characters/lawyer/" },
+  "prosecutor":{ "name": "Обвинение",  "color": "#a82b3c", "dir": "assets/characters/prosecutor/" },
+  "defendant": { "name": "Подсудимый", "color": "#7a6a3a", "dir": "assets/characters/defendant/" },
+  "w_pros":    { "name": "Свидетель обвинения", "color": "#8a4a8a", "dir": "assets/characters/w_pros/" },
+  "w_def":     { "name": "Свидетель защиты",    "color": "#3a8a7a", "dir": "assets/characters/w_def/" },
+  "juror":     { "name": "Присяжный",  "color": "#666",    "dir": "assets/characters/juror/" },
+  "narrator":  { "name": "Суд",        "color": "#3b3b4f", "dir": "assets/characters/judge/" },
+  "emotions": {
+    "normal": "normal.gif", "confident": "confident.gif", "thinking": "thinking.gif",
+    "pointing": "pointing.gif", "sweating": "sweating.gif", "shout": "shout.gif",
+    "damage": "damage.gif", "desk": "desk.gif"
+  }
+}
