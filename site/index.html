@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Суд онлайн</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <span id="title">Суд</span>
+    <span id="badges"><span id="conn" class="badge off">нет связи</span><span id="bot" class="badge hide">бот не отвечает</span></span>
+  </header>
+  <main id="home" class="hide"><p>Откройте ссылку на заседание из чата.</p></main>
+  <section id="court" class="hide">
+    <div class="pts"><span>Защита</span><div class="bar"><i id="pb" style="width:50%"></i></div><span>Обвинение</span><b id="pv">0:0</b></div>
+    <div id="stage">
+      <img id="bg" alt=""><img id="deskL" class="desk" alt=""><img id="deskR" class="desk" alt="">
+      <div id="chars"></div>
+      <div id="die" class="hide"><b id="dn">20</b><span id="dt"></span></div>
+      <div id="flash" class="hide"></div>
+      <div id="banner" class="hide"></div>
+      <div id="dialog"><div id="nameTag"></div><div id="text"></div><div id="next">▼</div></div>
+    </div>
+    <div id="bar">
+      <button id="btnLog">История</button><button id="btnRoster">Участники</button><button id="btnJury">Присяжные</button>
+      <button id="btnSnd">🔊</button><span id="phase"></span>
+    </div>
+    <div id="act" class="hide">
+      <div id="me"></div>
+      <div id="turn"></div><div id="pts"></div>
+      <div id="cmds"></div>
+      <div id="row"><input id="arg" maxlength="700" placeholder="Напишите свою реплику"><button id="send">Сказать</button></div>
+      <div id="err"></div>
+    </div>
+    <div id="spec" class="hide">Вы смотрите заседание как зритель.</div>
+    <aside id="panel" class="hide"><button id="close">×</button><div id="panelBody"></div></aside>
+  </section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
